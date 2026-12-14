@@ -1,0 +1,16 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC Form 8-K Material Events Run Summary",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Summary JSON",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "filings": {
+      "type": "string",
+      "title": "Extracted SEC Form 8-K Material Events Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

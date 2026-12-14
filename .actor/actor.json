@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-form-8k-material-events-api",
+  "title": "SEC Form 8-K Material Events, M&A & Cyber Breaches API",
+  "description": "Fast zero-proxy SEC EDGAR Form 8-K API: Item 1.05 cyber breaches, Item 5.02 CEO departures, M&A deals, earnings, bankruptcies & onlyNew delta alerts at $6/1k.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

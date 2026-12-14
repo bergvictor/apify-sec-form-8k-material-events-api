@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "SEC Form 8-K Material Events",
+      "transformation": {
+        "fields": [
+          "filingDate",
+          "ticker",
+          "companyName",
+          "formType",
+          "items",
+          "itemLabels",
+          "eventCategories",
+          "periodOfReport",
+          "sic",
+          "stateOfIncorp",
+          "secFilingUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "filingDate": { "label": "Filed", "format": "text" },
+          "ticker": { "label": "Ticker", "format": "text" },
+          "companyName": { "label": "Company", "format": "text" },
+          "formType": { "label": "Form", "format": "text" },
+          "items": { "label": "Items", "format": "array" },
+          "itemLabels": { "label": "Event Labels", "format": "array" },
+          "eventCategories": { "label": "Categories", "format": "array" },
+          "periodOfReport": { "label": "Event Date", "format": "text" },
+          "sic": { "label": "SIC", "format": "text" },
+          "stateOfIncorp": { "label": "State", "format": "text" },
+          "secFilingUrl": { "label": "SEC 8-K", "format": "link" }
+        }
+      }
+    }
+  }
+}

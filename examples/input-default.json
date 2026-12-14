@@ -1,0 +1,9 @@
+{
+  "query": "",
+  "itemCodes": [],
+  "daysBack": 7,
+  "includeAmendments": false,
+  "maxFilings": 20,
+  "onlyNew": false,
+  "kvStoreName": "sec-form-8k-seen"
+}

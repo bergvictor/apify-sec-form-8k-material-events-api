@@ -1,0 +1,62 @@
+{
+  "title": "SEC Form 8-K Material Events API Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Search Keyword, Company, or Ticker (Optional)",
+      "type": "string",
+      "description": "Optional free-text search across SEC Form 8-K filings (e.g. 'cybersecurity', 'NVIDIA', 'NVDA', 'acquisition', 'bankruptcy'). Leave empty for market-wide Form 8-K filings.",
+      "editor": "textfield",
+      "prefill": "",
+      "default": ""
+    },
+    "itemCodes": {
+      "title": "SEC 8-K Item Codes Filter (Optional)",
+      "type": "array",
+      "description": "Optional list of official SEC Form 8-K Item codes to match (e.g. ['1.05'] for Material Cybersecurity Incidents, ['5.02'] for CEO/Officer Departures, ['1.01', '2.01'] for M&A & Material Agreements, ['2.02'] for Earnings, ['1.03'] for Bankruptcy, ['4.02'] for Restatements). Leave empty for all items.",
+      "editor": "stringList",
+      "prefill": [],
+      "default": []
+    },
+    "daysBack": {
+      "title": "Days Back",
+      "type": "integer",
+      "description": "Lookback window in calendar days from today (1 to 365). Use 7-14 for general feeds or 90-365 for rarer events like Item 1.05 cyber breaches or Item 1.03 bankruptcies.",
+      "minimum": 1,
+      "maximum": 365,
+      "prefill": 7,
+      "default": 7
+    },
+    "includeAmendments": {
+      "title": "Include Form 8-K/A Amendments",
+      "type": "boolean",
+      "description": "When disabled (default), excludes Form 8-K/A amended filings and returns only original Form 8-K filings.",
+      "prefill": false,
+      "default": false
+    },
+    "maxFilings": {
+      "title": "Max Filings",
+      "type": "integer",
+      "description": "Maximum number of matching Form 8-K filings to return (1 to 500).",
+      "minimum": 1,
+      "maximum": 500,
+      "prefill": 20,
+      "default": 25
+    },
+    "onlyNew": {
+      "title": "Only Return New Filings (Delta Monitor)",
+      "type": "boolean",
+      "description": "Persist seen accessionNumber keys in an Apify Key-Value Store so scheduled monitors only emit and bill brand-new 8-K filings.",
+      "prefill": false,
+      "default": false
+    },
+    "kvStoreName": {
+      "title": "State Key-Value Store Name",
+      "type": "string",
+      "description": "Named Apify Key-Value Store used to persist seen Form 8-K accession numbers when onlyNew is enabled.",
+      "editor": "textfield",
+      "default": "sec-form-8k-seen"
+    }
+  }
+}
