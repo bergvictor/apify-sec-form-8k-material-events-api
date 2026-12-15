@@ -97,7 +97,7 @@ for row in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(f"{row['filingDate']} | {row['ticker']} | {row['companyName']} | {row['items']} | {row['secFilingUrl']}")
 ```
 
-## Quickstart: n8n & MCP (Claude Desktop, Cursor, Windsurf)
+## Quickstart: n8n & MCP (Claude Desktop, Cursor, VS Code, Windsurf)
 
 Connect directly via Apify's hosted MCP Server:
 
@@ -112,9 +112,13 @@ https://mcp.apify.com/?actors=vimplement/sec-form-8k-material-events-api
 
 ---
 
-## Free Tools, n8n Templates & Done-For-You Automation
+## Official Global MCP Registry & Interactive Setup Hubs
 
-- **[Free SEC 8-K Live Checker](https://vimplement-tools.pages.dev/sec-8k-events/)** & **[All Free Browser Tools](https://vimplement-tools.pages.dev)** — instant no-signup lookups right in your browser.
-- **[Free n8n Workflows & MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit)** — ready-to-import JSON workflows for financial monitoring, security alerts, and compliance.
-- **[More Zero-Proxy Apify APIs](https://apify.com/vimplement)** — SEC Form 4 Insider Trading (`$6/1k`), SEC Form 13F Hedge Fund Holdings (`$6/1k`), SEC Form D Startup Funding (`$8/1k`), Federal Register Rules (`$5/1k`), OpenFDA Drug Shortages (`$5/1k`), and more.
-- **Need a custom SEC 8-K cyber-breach, M&A, or CEO-change alert pipeline wired into Slack, CRM, or n8n?** Book a **[$299 flat 48h setup](https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation)** — live in 48 hours, fixed price, no retainers.
+Connect this Actor alongside all **21 Zero-Proxy Apify APIs** in seconds:
+
+- **Official Global MCP Registry (`v1.21.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
+- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
+- **20 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates for financial monitoring, security alerts, and compliance (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **19 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — instant no-signup lookups right in your browser, including our [Free SEC 8-K Live Checker](https://vimplement-tools.pages.dev/sec-8k-events/).
+- **21 Zero-Proxy Apify APIs:** [apify.com/vimplement](https://apify.com/vimplement) — SEC Form 4 Insider Trading (`$6/1k`), SEC Form 13F Hedge Fund Holdings (`$6/1k`), SEC Form D Startup Funding (`$8/1k`), Federal Register Rules (`$5/1k`), OpenFDA Drug Shortages (`$5/1k`), and more.
+- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom SEC 8-K cyber-breach, M&A, or CEO-change alert pipeline wired into Slack, CRM, or n8n](https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation) — live in 48 hours, fixed price, no retainers.
